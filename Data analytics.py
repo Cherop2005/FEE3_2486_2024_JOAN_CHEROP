@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 df = pd.read_csv("cocoa.csv")
 df["Year"] = df["Year"].astype(str)
 
-# Filter for Ghana and Ivory Coast cocoa beans
+# Filter for Ghana and Ivory Coast cocoa
 filtered = df[
     (df["Area"].isin(["Ghana", "Côte d'Ivoire"])) &
     (df["Item"] == "Cocoa, beans")
